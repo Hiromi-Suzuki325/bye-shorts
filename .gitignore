@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# ビルド成果物（配布用zipは都度再生成）
+*.zip
+
+# ローカル作業ディレクトリ
+.playwright-cli/
+plans/
+
+# Python（generate_icons.py 実行時の副産物）
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# エディタ・IDE
+.vscode/
+.idea/
+*.swp

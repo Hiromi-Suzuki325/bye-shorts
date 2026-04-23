@@ -1,0 +1,47 @@
+/* ホームフィードのShortsセクション */
+ytd-rich-shelf-renderer[is-shorts],
+ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* サイドバーの「ショート」リンク（英語・日本語両対応、展開・縮小両方） */
+ytd-guide-entry-renderer:has(a[href="/shorts/"]),
+ytd-guide-entry-renderer:has(a[title="ショート"]),
+ytd-guide-entry-renderer:has(a[title="Shorts"]),
+ytd-mini-guide-entry-renderer:has(a[href="/shorts/"]),
+ytd-mini-guide-entry-renderer:has(a[title="ショート"]),
+ytd-mini-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* 検索結果のShorts */
+ytd-video-renderer:has(a[href^="/shorts/"]) {
+  display: none !important;
+}
+
+/* 検索結果の「ショート」棚（新レンダラー対応） */
+grid-shelf-view-model:has(ytm-shorts-lockup-view-model),
+ytd-shelf-renderer:has(ytm-shorts-lockup-view-model),
+ytd-shelf-renderer:has(ytd-reel-item-renderer),
+ytm-shorts-lockup-view-model {
+  display: none !important;
+}
+
+/* おすすめ・関連動画のShorts */
+ytd-grid-video-renderer:has(a[href^="/shorts/"]),
+ytd-compact-video-renderer:has(a[href^="/shorts/"]) {
+  display: none !important;
+}
+
+/* ナビゲーションタブ・チャンネルページのShortsタブ（英語・日本語両対応） */
+yt-tab-shape[tab-title="Shorts"],
+yt-tab-shape[tab-title="ショート"],
+yt-tab-group-shape yt-tab-shape:has([tab-title="Shorts"]),
+yt-tab-group-shape yt-tab-shape:has([tab-title="ショート"]) {
+  display: none !important;
+}
+
+/* 通知のShorts */
+ytd-notification-renderer:has(a[href^="/shorts/"]) {
+  display: none !important;
+}
